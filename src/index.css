@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --canvas: #f6f4ef;
+    --ink: #1c1b18;
+    --moss: #4a463b;
+    --terracotta: #c46d53;
+    --sage: #7c9082;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    background-image:
+      radial-gradient(at 12% 8%, rgba(196, 109, 83, 0.08) 0px, transparent 48%),
+      radial-gradient(at 88% 18%, rgba(124, 144, 130, 0.11) 0px, transparent 52%),
+      radial-gradient(at 50% 92%, rgba(234, 228, 215, 0.65) 0px, transparent 55%);
+    min-height: 100vh;
+  }
+}
+
+.liquid-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(246, 244, 239, 0.56) 100%
+  );
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-top: 1px solid rgba(255, 255, 255, 0.85);
+  border-left: 1px solid rgba(255, 255, 255, 0.75);
+  border-right: 1px solid rgba(74, 70, 59, 0.1);
+  border-bottom: 1px solid rgba(74, 70, 59, 0.14);
+  box-shadow:
+    0 20px 45px -24px rgba(28, 27, 24, 0.16),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+}
+
+.kinetic-display {
+  font-size: clamp(3rem, 7.2vw, 6.75rem);
+  line-height: 0.94;
+  letter-spacing: -0.03em;
+}

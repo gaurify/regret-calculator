@@ -1,0 +1,32 @@
+# Regret Calculator
+
+**Impulse Purchase & Decision Cooling Engine** — Pause before checkout by translating price tags into real life-hours worked, 10-year compound opportunity cost, and a 24-hour cool-down vault.
+
+## Features
+
+- **Life-Hours Translator:** Converts any price into exact working hours and workdays based on your net monthly or hourly rate.
+- **Psychological Regret Risk Meter:** Evaluates affordability pressure alongside your current emotional trigger (*Late-night scroll, Bored, Stressed, FOMO, Retail therapy, Genuine need*).
+- **10-Year Compound Opportunity Cost & Trade-Offs:** Shows what the money grows into if invested at 10% p.a. and compares it to tangible everyday experiences.
+- **24-Hour Cool-Down Vault & Thermal Receipt:** Parks impulse items on a 24-hour cooling slip with live countdown timers and a demo fast-forward toggle.
+- **Regret-Avoided Wealth & PNG Export:** Tracks money saved, life-hours reclaimed, emotional triggers, and exports a shareable summary card.
+- **100% Client-Side & Private:** Runs completely in your browser (`LocalStorage`) with JSON backup export/import.
+
+## Tech Stack
+
+- React 18 + TypeScript + Vite
+- Tailwind CSS + Framer Motion + Lucide Icons
+- Vitest for unit testing
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build & Test
+
+```bash
+npm test
+npm run build
+```
